@@ -1,0 +1,28 @@
+@font-face {
+    font-family: "bing";
+    src: url(font/Bing\ Bam\ Boum.ttf);
+}
+
+@font-face {
+    font-family: "super";
+    src: url(font/Super\ Popstar.ttf);
+}
+
+.carousel-inner img {
+    width: 50px;
+    height: 560px;
+
+}
+
+.c1 {
+    font-family: bing;
+    font-size: 50px;
+    text-align: center;
+    color:chocolate;
+}
+
+.c2 {
+    font-family: super;
+    text-align: center;
+
+}
